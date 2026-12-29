@@ -1,0 +1,19 @@
+{
+  "name": "FITTRACK \u2014 Personal Trainer",
+  "short_name": "FITTRACK",
+  "description": "Offline-first personal fitness trainer and 90-day transformation tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d14",
+  "theme_color": "#090d14",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
